@@ -1,0 +1,9 @@
+HARDWARE/*-cache
+HARDWARE/*-table
+HARDWARE/*.lck
+AppExample/Debug
+AppExample/*.o
+AppExample/*.bin
+AppExample/*.su
+AppExample/*.obj
+AppExample/*.hex

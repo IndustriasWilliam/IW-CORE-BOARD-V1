@@ -1,0 +1,178 @@
+{
+  "product": "iW-Scott",
+  "company": "Indústrias William",
+  "subtitle": "Development Board Tools — Wi-Fi / Bluetooth LE baseado em ESP32-C3",
+  "subtitle_short": "Development Board Tools",
+  "header_right": "Datasheet — ESP32-C3",
+  "rev": "RV01",
+  "doc_date": "Documento gerado em junho/2026",
+  "hw_date": "",
+  "family": "Família: RISC-V · 2,4 GHz",
+
+  "assets": {
+    "logo": "assets/Logo.png",
+    "board_view": "assets/iW-Scott-BOARD-VIEW.png"
+  },
+
+  "ribbon": [
+    ["ESP32-C3", "RISC-V · até 160 MHz"],
+    ["Wi-Fi + BLE 5", "2,4 GHz · Mesh"],
+    ["8 / 16 MB", "Flash QSPI externa"],
+    ["USB-C + Li-ion", "PMIC PT1502"]
+  ],
+
+  "overview_title": "Visão Geral",
+  "overview": [
+    "A **iW-Scott** é uma placa Development Board Tools compacta e de baixo consumo da Indústrias William, construída em torno do SoC **Espressif ESP32-C3** — um microcontrolador RISC-V de 32 bits, single-core, com rádio **Wi-Fi 802.11 b/g/n (2,4 GHz)** e **Bluetooth 5 (LE)** integrados. A placa reúne em um único módulo a gestão de energia inteligente (PMIC **PT1502** com carregador de bateria de íon-lítio), um **acelerômetro de 3 eixos**, um **LED RGB endereçável WS2812B**, **memória flash QSPI externa** (versões de 8 MB ou 16 MB) e um conector USB-C para alimentação, programação e depuração.",
+    "Projetada para prototipagem e produtos finais, a iW-Scott atende a aplicações de **IoT**, **TinyML / Machine Learning embarcado**, **Edge Computing**, sensoriamento de movimento, wearables e automação conectada. A combinação de processador RISC-V, conectividade sem fio, alimentação por bateria gerenciada e sensor inercial integrado torna a placa uma plataforma autônoma pronta para projetos alimentados por bateria."
+  ],
+
+  "features_title": "Características Principais",
+  "features": [
+    ["SoC:", "Espressif ESP32-C3, RISC-V 32 bits single-core até 160 MHz"],
+    ["Sensor:", "acelerômetro de 3 eixos LIS3DH (I²C / SPI)"],
+    ["Memória interna:", "400 KB SRAM, 384 KB ROM, 4 MB flash no SoC"],
+    ["LED:", "RGB endereçável WS2812B (NeoPixel)"],
+    ["Flash externa QSPI:", "Winbond W25Q — 8 MB ou 16 MB"],
+    ["USB:", "conector USB-C com proteção ESD USBLC6"],
+    ["Conectividade:", "Wi-Fi 802.11 b/g/n 2,4 GHz + Bluetooth 5 (LE) / Mesh"],
+    ["Energia:", "entrada USB 5 V e bateria Li-ion monitorada"],
+    ["Antena:", "chip-antena AN9520-245 com rede de casamento"],
+    ["I/O:", "conector 2×9 — GPIO, ADC, I²C, SPI, UART, PWM"],
+    ["Cristal:", "oscilador de 40 MHz, capacitores de carga 22 pF"],
+    ["Botões:", "PLAY/ON, RESET (EN) e BOOT (download)"],
+    ["PMIC:", "PT1502 — carregador Li-ion, buck e múltiplos LDOs"],
+    ["Tensão lógica:", "3,3 V"]
+  ],
+
+  "block_title": "Diagrama de Blocos",
+  "block_note": "Linhas vermelhas indicam o caminho de alimentação; linhas cinzas indicam dados e sinais de controle.",
+  "block_diagram": {
+    "core": {"title": "ESP32-C3", "lines": ["RISC-V 32-bit", "Wi-Fi + Bluetooth 5 LE", "SRAM · ROM"]},
+    "blocks": [
+      {"title": "USB-C + USBLC6", "sub": "dados + 5 V + ESD", "side": "left", "flow": "data"},
+      {"title": "PMIC PT1502", "sub": "carregador Li-ion", "side": "left", "flow": "power"},
+      {"title": "Bateria Li-ion", "sub": "+ monitor de tensão", "side": "left", "flow": "power"},
+      {"title": "Acelerômetro LIS3DH", "sub": "3 eixos · I²C / SPI", "side": "right", "flow": "data"},
+      {"title": "LED RGB WS2812B", "sub": "endereçável", "side": "right", "flow": "data"},
+      {"title": "Conector 2×9 I/O", "sub": "GPIO · ADC · I²C · SPI · UART", "side": "right", "flow": "data"},
+      {"title": "Cristal 40 MHz", "sub": "+ botões EN / BOOT / PLAY", "side": "right", "flow": "data"},
+      {"title": "Antena 2,4 GHz", "sub": "AN9520-245 + casamento", "side": "top", "flow": "data"},
+      {"title": "Flash QSPI W25Q", "sub": "8 MB / 16 MB", "side": "bottom", "flow": "data"}
+    ]
+  },
+
+  "board_title": "Vista da Placa e Identificação de Componentes",
+  "board_intro": "A figura abaixo identifica os principais componentes da placa iW-Scott, o conector USB-C e o conector de expansão 2×9 (com o detalhe da numeração dos pinos).",
+  "board_caption": "Componentes identificados: acelerômetro, conector U.FL, ESP32-C3, antena cerâmica, memória flash 8 MB/16 MB, PMIC, interface USB/JTAG e LED RGB. Em destaque, o conector de expansão com a numeração dos pinos.",
+
+  "electrical": {
+    "title": "Especificações Elétricas",
+    "headers": ["Parâmetro", "Mín.", "Típ.", "Máx.", "Unidade / Observação"],
+    "rows": [
+      ["Tensão de entrada USB (V_BUS)", "4,5", "5,0", "5,5", "V — conector USB-C"],
+      ["Tensão de bateria (Li-ion)", "3,0", "3,7", "4,2", "V — célula única"],
+      ["Tensão lógica do sistema", "—", "3,3", "—", "V — gerada pelo PT1502"],
+      ["Corrente de carga da bateria", "—", "—", "≈1,0", "A — programável (PT1502)"],
+      ["Frequência de clock da CPU", "—", "—", "160", "MHz"],
+      ["Frequência do cristal", "—", "40", "—", "MHz"],
+      ["Consumo modo ativo (Wi-Fi TX)", "—", "~280", "—", "mA (pico de transmissão)"],
+      ["Consumo em modem-sleep", "—", "~20", "—", "mA"],
+      ["Consumo em deep-sleep", "—", "~5", "—", "µA"],
+      ["Temperatura de operação", "-40", "—", "+85", "°C"]
+    ],
+    "note": "Valores de consumo são típicos do ESP32-C3 e variam conforme firmware, potência de RF e periféricos ativos. A corrente de carga depende da configuração de resistores do PT1502 e da capacidade da bateria."
+  },
+
+  "power": {
+    "title": "Gestão de Energia (PMIC PT1502)",
+    "intro": "O circuito de energia é centrado no **PT1502**, que integra carregador de bateria de íon-lítio, conversor DC-DC tipo buck (com indutor de 2,2 µH) e reguladores LDO. Ele administra automaticamente a seleção entre alimentação por USB (5 V) e bateria, gerando o trilho de **3,3 V** do sistema.",
+    "headers": ["Recurso", "Descrição"],
+    "rows": [
+      ["Entradas de energia", "USB-C (5 V via V_BUS) e bateria Li-ion (conectores J3/J5)"],
+      ["Carregamento", "Carregador Li-ion integrado com indicação de status por LED (CHG_STAT)"],
+      ["Saídas", "Buck regulado + LDOs (LDO1/LDO2) para 3,3 V e trilhos auxiliares"],
+      ["Monitoramento", "Divisor BAT_LEVEL para leitura da tensão da bateria via ADC; sinais BAT_LOW / CHG_PROG"],
+      ["Controle", "Sinais PLAY_ON, µP_RESET e PWR_HOLD para sequência de ligamento / desligamento"]
+    ]
+  },
+
+  "peripherals_title": "Periféricos Integrados",
+  "peripherals": [
+    {"title": "Acelerômetro — LIS3DH", "text": "Sensor inercial de **3 eixos** de ultrabaixo consumo, com interfaces **I²C e SPI**, ideal para detecção de movimento, orientação, gestos e aplicações de TinyML. Conectado às linhas SDA/SCL/CS do ESP32-C3."},
+    {"title": "LED RGB — WS2812B", "text": "LED endereçável (NeoPixel) controlado por um único pino de dados (linha DIN), permitindo sinalização de status colorida via protocolo serial de 1 fio. Acionado pela linha U0TXD/GPIO21."},
+    {"title": "Memória Flash QSPI — W25Q", "text": "Memória flash serial externa Winbond no encapsulamento padrão, disponível em **8 MB (W25Q64)** ou **16 MB (W25Q128)**, conectada por barramento QSPI (CS/CLK/IO0–IO3) para armazenamento de firmware, modelos de ML, sistemas de arquivos e dados de aplicação."}
+  ],
+
+  "pinout": {
+    "title": "Mapa de Pinos / Conector de Expansão (2×9)",
+    "intro": "A placa expõe os GPIOs do ESP32-C3 em um conector duplo de 18 vias. A maioria dos pinos é multifuncional, suportando GPIO digital, entradas analógicas (ADC1), I²C, SPI, UART e PWM por software.",
+    "headers": ["Pino", "Sinal", "Tipo", "Funções alternativas", "Observações"],
+    "col_fracs": [0.07, 0.18, 0.15, 0.28, 0.32],
+    "center_cols": [0, 2],
+    "rows": [
+      ["1", "**GPIO0**", "GPIO", "ADC1_CH0, XTAL_32K_P", "Entrada analógica"],
+      ["2", "**GPIO1**", "GPIO", "ADC1_CH1, XTAL_32K_N", "Entrada analógica"],
+      ["3", "**GPIO2**", "GPIO", "ADC1_CH2", "Strapping / pull-up de boot (4,7 k)"],
+      ["4", "**GPIO3**", "GPIO", "ADC1_CH3", "Entrada analógica"],
+      ["5", "**GPIO4**", "GPIO", "ADC1_CH4, MTMS", "JTAG / ADC"],
+      ["6", "**GPIO5**", "GPIO", "ADC2_CH0, MTDI", "JTAG / ADC"],
+      ["7", "**GPIO6**", "GPIO", "MTCK", "GPIO / JTAG"],
+      ["8", "**GPIO7**", "GPIO", "MTDO", "GPIO / JTAG"],
+      ["9", "**GPIO8**", "GPIO", "—", "Strapping; pull-up de boot (4,7 k)"],
+      ["10", "**GPIO9**", "GPIO", "BOOT", "Strapping; botão BOOT (download)"],
+      ["11", "**GPIO10**", "GPIO", "PLAY_ON", "Controle de ligamento"],
+      ["12", "**GPIO20**", "GPIO", "U0RXD", "UART0 (console) — RX"],
+      ["13", "**GPIO21**", "GPIO", "U0TXD", "UART0 (console) — TX; → LED WS2812B"],
+      ["14", "**3V3**", "Alimentação", "—", "Saída regulada 3,3 V"],
+      ["15", "**GND**", "Alimentação", "—", "Referência / terra"],
+      ["16", "**GND**", "Alimentação", "—", "Referência / terra"],
+      ["17", "**BATT**", "Alimentação", "—", "Tensão da bateria Li-ion (3,0–4,2 V)"],
+      ["18", "**5V**", "Alimentação", "—", "Entrada/saída 5 V (V_BUS do USB-C)"]
+    ],
+    "note": "GPIO2, GPIO8 e GPIO9 são pinos de strapping — observe as restrições de nível durante o boot. A numeração de pinos segue o conector de expansão 2×9 (J4); pinos 17 (BATT) e 18 (5V) fornecem alimentação."
+  },
+
+  "buttons": {
+    "title": "Botões e Controles",
+    "headers": ["Botão", "Sinal", "Função"],
+    "rows": [
+      ["RESET (EN)", "ESP_EN", "Reinicia o ESP32-C3 (via transistor BC807)"],
+      ["BOOT", "GPIO9", "Entra em modo de download / programação ao reiniciar"],
+      ["PLAY / ON", "GPIO10 / PLAY_ON", "Ligamento e controle de energia (PT1502)"]
+    ]
+  },
+
+  "applications_title": "Aplicações",
+  "applications": [
+    "Internet das Coisas (IoT)", "Machine Learning / TinyML", "Edge Computing",
+    "Sensoriamento de movimento", "Wearables alimentados por bateria",
+    "Automação residencial e industrial", "Nós de rede mesh BLE",
+    "Dispositivos de monitoramento remoto", "Protótipos de produto conectado", "Beacons e rastreamento"
+  ],
+  "applications_note": "O acelerômetro embarcado combinado ao processamento RISC-V permite inferência local (reconhecimento de gestos, detecção de atividade e classificação de vibração) sem dependência de nuvem, enquanto o gerenciamento de bateria habilita operação autônoma de longa duração em campo.",
+
+  "mechanical": {
+    "title": "Informações Mecânicas e Ambientais",
+    "headers": ["Item", "Especificação"],
+    "rows": [
+      ["Conector principal", "USB-C (alimentação + dados)"],
+      ["Conector de expansão", "Header 2×9 (18 pinos), passo 2,54 mm"],
+      ["Furos de fixação", "Previstos no projeto (seção Mounting Holes)"],
+      ["Bateria", "Conectores dedicados para célula Li-ion única"],
+      ["Temperatura de operação", "-40 °C a +85 °C (limitada pelo ESP32-C3)"],
+      ["Tensão lógica", "3,3 V"]
+    ]
+  },
+
+  "versions": {
+    "title": "Identificação das Versões",
+    "headers": ["Variante", "Flash externa QSPI", "Aplicação recomendada"],
+    "rows": [
+      ["**iW-Scott / 8 MB**", "Winbond W25Q64 (8 MB)", "Firmware IoT padrão, OTA, sistemas de arquivos"],
+      ["**iW-Scott / 16 MB**", "Winbond W25Q128 (16 MB)", "Modelos de ML maiores, logging extenso, multi-OTA"]
+    ]
+  },
+
+  "footer_note": "Documento técnico preliminar elaborado a partir do esquema elétrico do projeto iW-Scott (Rev. RV01, 2023-07-05). Especificações de consumo e tensões são valores típicos/derivados dos componentes; consulte os datasheets dos fabricantes (Espressif ESP32-C3, PT1502, LIS3DH, Winbond W25Q, WS2812B) para parâmetros garantidos. (c) Indústrias William — Changing the world for a better future."
+}

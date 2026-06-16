@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group1">
+      <Text Id="STATUSBAR_TITLE" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Monitor de Temperatura</Translation>
+      </Text>
+      <Text Id="STATUSBAR_CLOCK" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="STATUSBAR_BATTERY" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;%</Translation>
+      </Text>
+      <Text Id="SENSORCARD_LABEL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="SENSORCARD_VALUE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="ANALYSIS_SELECTED" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Selecionados</Translation>
+      </Text>
+      <Text Id="ANALYSIS_DIFF_LABEL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Diferenca</Translation>
+      </Text>
+      <Text Id="ANALYSIS_MEAN_LABEL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Media</Translation>
+      </Text>
+      <Text Id="ANALYSIS_STD_LABEL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Desvio</Translation>
+      </Text>
+      <Text Id="ANALYSIS_VALUE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="FOOTER_SELECT" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Selecionar</Translation>
+      </Text>
+      <Text Id="FOOTER_GRAPH" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Grafico</Translation>
+      </Text>
+      <Text Id="FOOTER_CONFIG" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Config</Translation>
+      </Text>
+      <Text Id="KEY_LABEL" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="FIELD_VALUE" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="BTN_SAVE" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Salvar</Translation>
+      </Text>
+      <Text Id="BTN_BACK" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Voltar</Translation>
+      </Text>
+      <Text Id="BTN_GENERATE" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Gerar HTML</Translation>
+      </Text>
+      <Text Id="CFG_MENU_TITLE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Configuracoes</Translation>
+      </Text>
+      <Text Id="CFG_BTN_NET" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Rede / WiFi</Translation>
+      </Text>
+      <Text Id="CFG_BTN_MQTT" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Broker MQTT</Translation>
+      </Text>
+      <Text Id="CFG_BTN_FILE" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Arquivo do relatorio</Translation>
+      </Text>
+      <Text Id="CFG_NET_TITLE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Configurar Rede</Translation>
+      </Text>
+      <Text Id="CFG_MQTT_TITLE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Configurar MQTT</Translation>
+      </Text>
+      <Text Id="CFG_FILE_TITLE" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">Arquivo do relatorio</Translation>
+      </Text>
+      <Text Id="LBL_SSID" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">SSID</Translation>
+      </Text>
+      <Text Id="LBL_PASS" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Senha</Translation>
+      </Text>
+      <Text Id="LBL_BROKER" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Broker (IP/host)</Translation>
+      </Text>
+      <Text Id="LBL_PORT" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Porta</Translation>
+      </Text>
+      <Text Id="LBL_FILE" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Arquivo (.htm)</Translation>
+      </Text>
+      <Text Id="LBL_CLIENT" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Cliente</Translation>
+      </Text>
+      <Text Id="LBL_LOCAL" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Local</Translation>
+      </Text>
+      <Text Id="LBL_OPERATOR" Alignment="Left" TypographyId="Small">
+        <Translation Language="GB">Operador</Translation>
+      </Text>
+      <Text Id="REPORT_BUSY" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Gerando PDF...</Translation>
+      </Text>
+      <Text Id="REPORT_OK" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">PDF salvo</Translation>
+      </Text>
+      <Text Id="REPORT_FAIL" Alignment="Center" TypographyId="Small">
+        <Translation Language="GB">Falha ao salvar</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="verdana.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.:-_@/" />
+    <Typography Id="Large" Font="verdana.ttf" Size="40" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.:-_@/" />
+    <Typography Id="Small" Font="verdana.ttf" Size="14" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.:-_@/" />
+  </Typographies>
+</TextDatabase>
